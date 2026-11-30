@@ -52,7 +52,6 @@ linkedin = Heerak Vora             | https://www.linkedin.com/in/heerakvora08
 linkedin = Ishan Srivastava        | https://www.linkedin.com/in/ishan-srivastava-50222422a
 linkedin = Jeetaksh Gandhi         | https://www.linkedin.com/in/jeetaksh
 linkedin = Lakshita Mittal         | https://www.linkedin.com/in/lakshitamittal
-linkedin = Manas Agnihotri         | https://www.linkedin.com/in/manas-agnihotri-55aa03203
 linkedin = Mansi Yadav             | https://www.linkedin.com/in/mansi-yadav-658228231
 linkedin = Megha Agarwal           | https://www.linkedin.com/in/megha-agarwal-6102241bb
 linkedin = Mohil Mehra             | https://www.linkedin.com/in/mohil-mehra
@@ -69,9 +68,10 @@ linkedin = Subhrima Naha           | https://www.linkedin.com/in/subhrima-naha-2
 linkedin = Suhani Gandhi           | https://www.linkedin.com/in/suhani-gandhi-311968253
 linkedin = Teja Vignesh S          | https://www.linkedin.com/in/teja-vignesh-s
 linkedin = Vaibhav Rai Bansal      | https://www.linkedin.com/in/vaibhav-rai-bansal
-linkedin = Vanshika Jain           | https://www.linkedin.com/in/vanshika-jain-ab8034252
 linkedin = Vidushi Bajpai          | https://www.linkedin.com/in/vidushi-bajpai-76a662251
-
+linkedin = Manvith Allamneni       | https://www.linkedin.com/in/manvith-allamneni/
+linkedin = Sagnik Basu             | https://www.linkedin.com/in/sagnik-basu-53b919195/
+linkedin = Sailesh GBV             | https://www.linkedin.com/in/gbv-sailesh-455193362/
 
 # ── Website Team (Web Committee, MDI) ─────────────────────────────────
 linkedin = Tarun Sarkar            | https://www.linkedin.com/in/tarunsarkar
