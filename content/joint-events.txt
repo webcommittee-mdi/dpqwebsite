@@ -27,6 +27,10 @@
 #
 # ──────────────────────────────────────────────────────────────────────
 
+event = Quiz Arc 2026 | Infinite Pounces
+event = Syllogism 2026 | Tark
+event = The Quiet Before the Loud 2026 | Focus
+event = Zero Hour 2026 | 180DC
 event = Tark Vitark | Tark
 event = Strategy Sprint | 180 DC
 event = Quiz Arc | Infinite Pounces

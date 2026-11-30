@@ -53,7 +53,7 @@ partner_with_us =
 # Leave out what you don't want to show, e.g.  contact = Aarav Sharma | Secretary, Delphique | +91 98765 43210
 # With a LinkedIn link (here, or for the same name in team.txt) the name opens their profile.
 contact = Devansh Goenka | Secretary, Delphique | +91 99535 68303 | https://www.linkedin.com/in/devansh-goenka11
-contact = Nancy Bhardwaj | Joint Secretary, Delphique | +91 79884 78031 | https://www.linkedin.com/in/nancy-bhardwaj
+contact = Nancy Bhardwaj | Joint Secretary, Delphique | +91 79884 78031 | https://www.linkedin.com/in/nancy-bhardwaj-/
 
 # A general Delphique email and phone (optional). Several are fine:  phone = +91 98765 43210 / +91 91234 56789
 email = delphique@mdi.ac.in
