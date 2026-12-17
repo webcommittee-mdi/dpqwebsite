@@ -387,48 +387,40 @@ function TeamStrip() {
 
 /* ── Partners ──────────────────────────────────────────────────────────── */
 
+
+/* ── Partners ──────────────────────────────────────────────────────────── */
+
 function Partners() {
-  const partnerLink = link("partner_with_us") || contact.emails[0]?.href || "";
-  {/*
+  if (!partners.length) return null;
+
   return (
-    <section className="py-24 lg:py-32" aria-labelledby="partners-title">
+    <section className="overflow-hidden py-24 lg:py-36" aria-labelledby="partners-title">
       <div className="wrap">
-        {partners.length > 0 && (
-          <>
-            <h2 id="partners-title" className="mb-10 text-center font-display text-2xl text-mute">
-              Our Partners
-            </h2>
-            <ul className="mb-20 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-              {partners.map((p) => (
-                <li key={p.src} className="grid h-24 place-items-center bg-white px-6 md:h-28">
-                  <img src={p.src} alt={p.name} loading="lazy" className="max-h-12 w-auto max-w-full object-contain md:max-h-14" />
-                </li>
-              ))}
-            </ul>
-          </>
-        )}
-        <div className="grid gap-8 border border-line p-8 md:p-12 lg:grid-cols-[1.4fr_1fr] lg:items-center">
-          <div>
-            <h2 id={partners.length ? undefined : "partners-title"} className="display mb-4 text-[clamp(1.75rem,3vw,2.5rem)]">
-              Partner With Delphique
-            </h2>
-            <p className="lede">
-              Put your brand in front of students from India's leading B-schools across two days of competitions, panels and live projects.
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-4 lg:justify-end">
-            {partnerLink && (
-              <A href={partnerLink} className="btn btn-primary">
-                Partner With Us
-              </A>
-            )}
-            <BrochureButton />
-          </div>
-        </div>
+        <SectionHead
+          id="partners-title"
+          title="This Year's Sponsors"
+        >
+          The organisations supporting Delphique {site.eventYear}.
+        </SectionHead>
+
+        <ul className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5">
+          {partners.map((p) => (
+            <li
+              key={p.src}
+              className="grid h-28 place-items-center rounded-sm bg-white px-6 md:h-32"
+            >
+              <img
+                src={p.src}
+                alt={p.name}
+                loading="lazy"
+                className="max-h-16 w-auto max-w-full object-contain md:max-h-20"
+              />
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
-  */}
 }
 
 /* ── Final call to action ──────────────────────────────────────────────── */
