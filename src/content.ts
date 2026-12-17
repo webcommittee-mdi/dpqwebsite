@@ -815,6 +815,9 @@ export const partners = Object.keys(logos)
   .sort(byPath)
   .map((p) => ({ name: nameParts(fileName(p))[0] ?? "", src: logos[p] }));
 
+  console.log("ALL LOGO PATHS:", Object.keys(logos));
+console.log("PARTNER LOGOS:", partners);
+
 export type Photo = { thumb: string; full: string; width: number; height: number; album: string; albumId: string };
 export type Album = { id: string; title: string; year: string; photos: Photo[] };
 
